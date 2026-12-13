@@ -1,0 +1,10 @@
+-------------------------
+Jumlah data : 6
+Rata-rata kelas : 80.833336
+Nilai tertinggi : 92.000000
+=========================
+-------------------------
+Jumlah data : 6
+Rata-rata kelas : 80.833336
+Nilai tertinggi : 92.000000
+=========================
