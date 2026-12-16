@@ -5,7 +5,7 @@ int inputPemakaian();
 int hitungTagihan(int volume);
 void cetakTagihan(int volume, int totalTagihan);
 void simpanStrukFile(int volume, int totalTagihan);
-void bacaRiwayatFile(); // Diubah: tidak perlu parameter
+void bacaRiwayatFile();
 
 int main() {
     int volume;
@@ -29,7 +29,7 @@ int main() {
     return 0;
 }
 
-// Function 1: Input & Validasi dengan while (Tetap)
+// Function 1: Input & Validasi dengan while
 int inputPemakaian() {
     int v;
     printf("Masukkan pemakaian air (dalam meter kubik): ");
@@ -41,7 +41,7 @@ int inputPemakaian() {
     return v;
 }
 
-// Function 2: Perhitungan Tagihan (Tetap)
+// Function 2: Perhitungan Tagihan
 int hitungTagihan(int volume) {
     int total;
     if (volume <= 10) {
@@ -53,7 +53,7 @@ int hitungTagihan(int volume) {
     return total;
 }
 
-// Procedure: Menampilkan Hasil (Tetap)
+// Procedure: Menampilkan Hasil
 void cetakTagihan(int volume, int totalTagihan) {
     printf("\n=== TAGIHAN AIR PDAM ===\n");
     printf("Volume Pemakaian : %d Meter kubik\n", volume);
@@ -61,7 +61,7 @@ void cetakTagihan(int volume, int totalTagihan) {
     printf("========================\n");
 }
 
-// Procedure: Menyimpan Struk File (Tetap)
+// Procedure: Menyimpan Struk File
 void simpanStrukFile(int volume, int totalTagihan) {
     FILE *fp = fopen("riwayat_pdam.txt", "a");
     if (fp != NULL) {
@@ -71,7 +71,7 @@ void simpanStrukFile(int volume, int totalTagihan) {
     }
 }
 
-// Procedure: Membaca Riwayat File (Diperbaiki)
+// Procedure: Membaca Riwayat File
 void bacaRiwayatFile() {
     FILE *fp = fopen("riwayat_pdam.txt", "r");
     int n = 1;

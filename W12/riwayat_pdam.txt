@@ -1,12 +1,6 @@
 Volume: 8 m3 | Total Tagihan: Rp26000
 Volume: 15 m3 | Total Tagihan: Rp47500
-Volume: 100 m3 | Total Tagihan: Rp345000
-Volume: 290 m3 | Total Tagihan: Rp1010000
-Volume: 6767 m3 | Total Tagihan: Rp23679500
-Volume: 500 m3 | Total Tagihan: Rp1745000
-Volume: 799 m3 | Total Tagihan: Rp2791500
-
-Volume: 54 m3 | Total Tagihan: Rp184000
-Volume: 65 m3 | Total Tagihan: Rp222500
-Volume: 78 m3 | Total Tagihan: Rp268000
-Volume: 537 m3 | Total Tagihan: Rp1874500
+Volume: 666 m3 | Total Tagihan: Rp2326000
+Volume: 14 m3 | Total Tagihan: Rp44000
+Volume: 27 m3 | Total Tagihan: Rp89500
+Volume: 999 m3 | Total Tagihan: Rp3491500

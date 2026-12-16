@@ -107,5 +107,5 @@ void simpanRekap(int n, float rata, float maks) {
 	    fclose(fp);
 	}
 
-        printf("[Info] Transaksi berhasil diarsipkan ke hasil_rekap.txt\n");
+        printf("[Info] Data berhasil diarsipkan ke hasil_rekap.txt\n");
 }
