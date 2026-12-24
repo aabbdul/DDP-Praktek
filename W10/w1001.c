@@ -7,6 +7,7 @@ void TampilkanStruk(int nilaitarif);
 int main(){
 	
 	int usia, tarif;
+
 	inputUsia(&usia); // parse in = parsing by reference
 	tarif = HitungArif(usia); // parse out
 	TampilkanStruk(tarif); // parse out dari sisi main
@@ -15,8 +16,10 @@ int main(){
 }
 
 void inputUsia(int *usia){
-	printf("Masukkan Usia : ");
-	scanf("%d", usia);
+	do{
+		printf("Masukkan Usia : ");
+		scanf("%d", usia);
+	} while (*usia<0 || *usia>120);
 }
 int HitungArif(int usia){
 	if(usia>=12){

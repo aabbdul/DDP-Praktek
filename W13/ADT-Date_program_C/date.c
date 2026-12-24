@@ -159,18 +159,18 @@ void SelisihDate (date D1, date D2)
 {
 	/* Kembangkan algoritma Anda di area ini */
 	
-	// Kalo yang disuruh emang CUMA TANGGALNYA aja (gw ga tau anjay)
+	// Kalo yang disuruh emang CUMA TANGGALNYA aja
 	if(GetTgl(D1)>GetTgl(D2)){
-		printf("Selisih dua tanggal (secara harfiah tanggal/hari) adalah : %d hari", GetTgl(D1)-GetTgl(D2));
+		printf("Selisih dua tanggal adalah : %d hari", GetTgl(D1)-GetTgl(D2));
 	}
 	else{
-		printf("Selisih dua tanggal (secara harfiah tanggal/hari) adalah : %d hari", GetTgl(D2)-GetTgl(D1));
+		printf("Selisih dua tanggal adalah : %d hari", GetTgl(D2)-GetTgl(D1));
 	}
 	
 	// Kalo sama bulan dan tahunnya (dalam satuan hari)
 	date n;
 	int hari = 0;
-	// buat ngurutin atau cek dari tanggal yg paling kecil, biar nanti diloopnya tinggal maju aja ngitungnya. ga bisa ngitung mundur jir
+	// buat ngurutin atau cek dari tanggal yg paling kecil, biar nanti diloopnya tinggal maju aja ngitungnya
 	if ((GetThn(D1)>GetThn(D2)) || (GetThn(D1)==GetThn(D2)&&GetBln(D1)>GetBln(D2)) || (GetThn(D1)==GetThn(D2)&&GetBln(D1)==GetBln(D2)&&GetTgl(D1)>GetTgl(D2))){
 		n = D1;
 		D1 = D2;

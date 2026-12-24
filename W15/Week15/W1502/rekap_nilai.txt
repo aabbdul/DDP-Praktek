@@ -1,0 +1,5 @@
+Jumlah data = 6
+Rata-rata = 75.00
+Tertinggi = 90.50
+Mencapai batas (iteratif) = 4
+Mencapai batas (rekursif) = 4
