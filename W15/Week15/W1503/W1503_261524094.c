@@ -92,16 +92,16 @@ int totalDenda(Alat l[], int n){
 
 void tulisRekap(FILE *tujuan, Alat l[], int n, int telat, int denda) {
 
-    int i = 0;
-    fprintf(tujuan, "%-6s %-10s %9s %7s\n", "Kode", "Status", "HariTelat", "Denda");
+    int i=0;
+    fprintf(tujuan, "%s %s %s %s\n", "Kode", "Status", "HariTelat", "Denda");
     while (i < n) {
-        fprintf(tujuan, "%-6s ", l[i].kode);
+        fprintf(tujuan, "%s ", l[i].kode);
         if (l[i].hariTerlambat > 0) {
-            fprintf(tujuan, "%-10s ", "TERLAMBAT");
+            fprintf(tujuan, "%s ", "TERLAMBAT");
         } else {
-            fprintf(tujuan, "%-10s ", "TEPAT");
+            fprintf(tujuan, "%s ", "TEPAT");
         }
-        fprintf(tujuan, "%5d %11d\n", l[i].hariTerlambat, l[i].denda);
+        fprintf(tujuan, "%d %d\n", l[i].hariTerlambat, l[i].denda);
         i++;
     }
     fprintf(tujuan, "Jumlah data = %d\n", n);
